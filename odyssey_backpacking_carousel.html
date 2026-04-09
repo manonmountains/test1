@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Out on Odyssey – Backpacking Season 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;700;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F0EDE8;
+    --orange: #F15A22;
+    --dark: #1A1A1A;
+    --mid: #5a5450;
+    --light-rule: rgba(26,26,26,0.12);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #d8d4cf;
+    font-family: 'Barlow', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    padding: 40px 20px 60px;
+  }
+
+  h1.page-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 4px;
+  }
+
+  /* ─────────────────────────────────────────
+     SLIDE WRAPPER  (1080 × 1350 Instagram portrait)
+     Shown at 50% = 540 × 675 for preview
+  ───────────────────────────────────────── */
+  .slide-wrap {
+    width: 540px;
+    height: 675px;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    box-shadow: 0 8px 48px rgba(0,0,0,0.18);
+  }
+
+  .slide-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #999;
+    margin-bottom: 8px;
+    text-align: center;
+  }
+
+  /* ═══════════════════════════════════════
+     SLIDE 0 — OPENING STORY / HYPE CARD
+  ═══════════════════════════════════════ */
+  .slide-0 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 48px 44px 44px;
+  }
+
+  .slide-0 .top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .slide-0 .brand-mark {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--orange);
+  }
+
+  .slide-0 .season-tag {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 300;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--mid);
+    border: 1px solid var(--light-rule);
+    padding: 5px 10px;
+  }
+
+  .slide-0 .hero-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 32px 0 24px;
+  }
+
+  .slide-0 .eyebrow {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 300;
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 18px;
+  }
+
+  .slide-0 .headline {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 88px;
+    line-height: 0.88;
+    text-transform: uppercase;
+    color: var(--dark);
+    letter-spacing: -1px;
+  }
+
+  .slide-0 .headline span {
+    color: var(--orange);
+  }
+
+  .slide-0 .rule {
+    width: 48px;
+    height: 2px;
+    background: var(--orange);
+    margin: 28px 0;
+  }
+
+  .slide-0 .body-copy {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--mid);
+    max-width: 380px;
+  }
+
+  .slide-0 .bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .slide-0 .trek-list-preview {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .slide-0 .trek-list-preview span {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 400;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--dark);
+    opacity: 0.5;
+  }
+
+  .slide-0 .swipe-cta {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 300;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--mid);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .slide-0 .swipe-cta::after {
+    content: '→';
+    font-size: 14px;
+    color: var(--orange);
+  }
+
+  /* Decorative corner element */
+  .slide-0 .corner-deco {
+    position: absolute;
+    top: 0; right: 0;
+    width: 120px; height: 120px;
+    border-left: 1px solid var(--light-rule);
+    border-bottom: 1px solid var(--light-rule);
+  }
+
+  .slide-0 .bottom-deco {
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 90px; height: 90px;
+    border-right: 1px solid var(--light-rule);
+    border-top: 1px solid var(--light-rule);
+  }
+
+  /* ═══════════════════════════════════════
+     TREK CARDS (Slides 1–6)
+  ═══════════════════════════════════════ */
+  .trek-card {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    height: 100%;
+  }
+
+  /* ── IMAGE ZONE ── */
+  .image-zone {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    background: #ddd9d3;
+  }
+
+  .image-placeholder .ph-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 300;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #999;
+  }
+
+  .image-placeholder .ph-icon {
+    font-size: 28px;
+    opacity: 0.3;
+  }
+
+  /* Overlay gradient at bottom of image */
+  .image-zone::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 80px;
+    background: linear-gradient(to bottom, transparent, var(--cream));
+  }
+
+  /* Difficulty badge overlaid on image */
+  .diff-badge {
+    position: absolute;
+    top: 20px; right: 20px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border: 1.5px solid var(--dark);
+    background: var(--cream);
+    color: var(--dark);
+    z-index: 2;
+  }
+
+  .diff-badge.highlight {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: #fff;
+  }
+
+  /* Slide counter */
+  .slide-counter {
+    position: absolute;
+    top: 20px; left: 20px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 300;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--mid);
+    z-index: 2;
+  }
+
+  /* ── INFO ZONE ── */
+  .info-zone {
+    padding: 20px 36px 30px;
+    background: var(--cream);
+    position: relative;
+  }
+
+  .info-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+  }
+
+  .trek-name {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 52px;
+    line-height: 0.92;
+    text-transform: uppercase;
+    color: var(--dark);
+    letter-spacing: -0.5px;
+  }
+
+  .trek-name .accent {
+    color: var(--orange);
+  }
+
+  .trek-region {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 300;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--mid);
+    margin-top: 4px;
+  }
+
+  .trek-stats {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .stat-value {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--dark);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 300;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--mid);
+  }
+
+  .info-divider {
+    width: 100%;
+    height: 1px;
+    background: var(--light-rule);
+    margin: 14px 0;
+  }
+
+  .info-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .trek-hook {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 300;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--mid);
+    max-width: 260px;
+  }
+
+  .trek-hook strong {
+    font-weight: 500;
+    color: var(--dark);
+  }
+
+  .brand-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+  }
+
+  .brand-footer .logo-text {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--orange);
+  }
+
+  .brand-footer .handle {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 300;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: var(--mid);
+  }
+
+  /* ── HIGHLIGHT CARD (Kang La) ── */
+  .slide-highlight .image-zone::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--orange);
+    z-index: 3;
+  }
+
+  .slide-highlight .trek-name {
+    font-size: 58px;
+  }
+
+  .highlight-ribbon {
+    position: absolute;
+    bottom: 12px; left: 36px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--orange);
+  }
+
+  /* ── LAST CARD — CTA ── */
+  .slide-cta {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 48px 44px 44px;
+    background: var(--dark);
+  }
+
+  .slide-cta .brand-mark {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--orange);
+  }
+
+  .slide-cta .cta-hero {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 24px 0;
+  }
+
+  .slide-cta .cta-eyebrow {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 300;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 16px;
+  }
+
+  .slide-cta .cta-head {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 72px;
+    line-height: 0.88;
+    text-transform: uppercase;
+    color: var(--cream);
+    letter-spacing: -1px;
+    margin-bottom: 24px;
+  }
+
+  .slide-cta .cta-head span { color: var(--orange); }
+
+  .slide-cta .cta-rule {
+    width: 40px;
+    height: 2px;
+    background: var(--orange);
+    margin-bottom: 20px;
+  }
+
+  .slide-cta .cta-sub {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 1.65;
+    color: rgba(240,237,232,0.65);
+    max-width: 320px;
+  }
+
+  .slide-cta .cta-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .cta-pill {
+    background: var(--orange);
+    color: #fff;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    padding: 10px 20px;
+  }
+
+  .cta-handle {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 300;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: rgba(240,237,232,0.4);
+  }
+</style>
+</head>
+<body>
+
+<h1 class="page-title">Out on Odyssey — Backpacking Season 2026 · Carousel</h1>
+<p style="font-family:'Barlow',sans-serif;font-weight:300;font-size:12px;color:#999;letter-spacing:1px;margin-top:-8px;margin-bottom:16px;">Screenshot each slide individually. Add your photos in the image placeholder zones.</p>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 0 — SEASON OPENER
+════════════════════════════════════════════ -->
+<div class="slide-label">Slide 01 — Season Opener</div>
+<div class="slide-wrap slide-0">
+  <div class="corner-deco"></div>
+  <div class="bottom-deco"></div>
+
+  <div class="top-row">
+    <div class="brand-mark">Out on Odyssey</div>
+    <div class="season-tag">Monsoon 2026</div>
+  </div>
+
+  <div class="hero-text">
+    <div class="eyebrow">The season we've been waiting for</div>
+    <div class="headline">It's<br><span>Time.</span></div>
+    <div class="rule"></div>
+    <div class="body-copy">
+      Dust off the pack. Pull out the old rain jacket.<br>
+      Snow on the high passes is melting — and the Himalayas' best-kept secrets are about to open their doors.
+    </div>
+  </div>
+
+  <div class="bottom-row">
+    <div class="trek-list-preview">
+      <span>Pin Parvati · Bara Banghal · Parang La</span>
+      <span>Miyar Valley · Ghepan Lake · Kang La</span>
+    </div>
+    <div class="swipe-cta">Swipe to explore</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 1 — PIN PARVATI
+════════════════════════════════════════════ -->
+<div class="slide-label">Slide 02 — Pin Parvati Pass</div>
+<div class="slide-wrap">
+  <div class="trek-card">
+    <div class="image-zone" style="height:360px">
+      <div class="image-placeholder">
+        <span class="ph-icon">🏔</span>
+        <span class="ph-label">Add Pin Parvati photo here</span>
+      </div>
+      <div class="diff-badge">Challenging</div>
+      <div class="slide-counter">02 / 07</div>
+    </div>
+    <div class="info-zone">
+      <div class="info-top">
+        <div>
+          <div class="trek-name">Pin<br><span class="accent">Parvati</span></div>
+          <div class="trek-region">Kullu ↔ Spiti, Himachal Pradesh</div>
+        </div>
+        <div class="trek-stats">
+          <div class="stat">
+            <div class="stat-value">~110 km</div>
+            <div class="stat-label">Distance</div>
+          </div>
+          <div class="stat" style="margin-top:6px">
+            <div class="stat-value">5,319 m</div>
+            <div class="stat-label">Max Elevation</div>
+          </div>
+        </div>
+      </div>
+      <div class="info-divider"></div>
+      <div class="info-bottom">
+        <div class="trek-hook">Two worlds collide. Cross from the green valleys of Kullu into the stark silence of <strong>Spiti</strong> over a glaciated pass that very few dare.</div>
+        <div class="brand-footer">
+          <div class="logo-text">Out on Odyssey</div>
+          <div class="handle">@outonodyssey</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 2 — BARA BANGHAL
+════════════════════════════════════════════ -->
+<div class="slide-label">Slide 03 — Bara Banghal</div>
+<div class="slide-wrap">
+  <div class="trek-card">
+    <div class="image-zone" style="height:360px">
+      <div class="image-placeholder">
+        <span class="ph-icon">🏔</span>
+        <span class="ph-label">Add Bara Banghal photo here</span>
+      </div>
+      <div class="diff-badge">Moderate–Hard</div>
+      <div class="slide-counter">03 / 07</div>
+    </div>
+    <div class="info-zone">
+      <div class="info-top">
+        <div>
+          <div class="trek-name">Bara<br><span class="accent">Banghal</span></div>
+          <div class="trek-region">Kangra & Chamba, Himachal Pradesh</div>
+        </div>
+        <div class="trek-stats">
+          <div class="stat">
+            <div class="stat-value">~100 km</div>
+            <div class="stat-label">Distance</div>
+          </div>
+          <div class="stat" style="margin-top:6px">
+            <div class="stat-value">4,580 m</div>
+            <div class="stat-label">Max Elevation</div>
+          </div>
+        </div>
+      </div>
+      <div class="info-divider"></div>
+      <div class="info-bottom">
+        <div class="trek-hook">A trek through a valley so remote, its Gaddi shepherd community sees the outside world only a few months a year. <strong>Untouched. Unhurried.</strong></div>
+        <div class="brand-footer">
+          <div class="logo-text">Out on Odyssey</div>
+          <div class="handle">@outonodyssey</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 3 — PARANG LA
+════════════════════════════════════════════ -->
+<div class="slide-label">Slide 04 — Parang La</div>
+<div class="slide-wrap">
+  <div class="trek-card">
+    <div class="image-zone" style="height:360px">
+      <div class="image-placeholder">
+        <span class="ph-icon">🏔</span>
+        <span class="ph-label">Add Parang La photo here</span>
+      </div>
+      <div class="diff-badge">Challenging</div>
+      <div class="slide-counter">04 / 07</div>
+    </div>
+    <div class="info-zone">
+      <div class="info-top">
+        <div>
+          <div class="trek-name">Parang<br><span class="accent">La</span></div>
+          <div class="trek-region">Spiti ↔ Ladakh</div>
+        </div>
+        <div class="trek-stats">
+          <div class="stat">
+            <div class="stat-value">~120 km</div>
+            <div class="stat-label">Distance</div>
+          </div>
+          <div class="stat" style="margin-top:6px">
+            <div class="stat-value">5,578 m</div>
+            <div class="stat-label">Max Elevation</div>
+          </div>
+        </div>
+      </div>
+      <div class="info-divider"></div>
+      <div class="info-bottom">
+        <div class="trek-hook">A high-altitude traverse across one of the oldest trade routes between Spiti and Ladakh. Raw, windy, and <strong>absolutely magnificent.</strong></div>
+        <div class="brand-footer">
+          <div class="logo-text">Out on Odyssey</div>
+          <div class="handle">@outonodyssey</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 4 — MIYAR VALLEY
+════════════════════════════════════════════ -->
+<div class="slide-label">Slide 05 — Miyar Valley</div>
+<div class="slide-wrap">
+  <div class="trek-card">
+    <div class="image-zone" style="height:360px">
+      <div class="image-placeholder">
+        <span class="ph-icon">🏔</span>
+        <span class="ph-label">Add Miyar Valley photo here</span>
+      </div>
+      <div class="diff-badge">Moderate</div>
+      <div class="slide-counter">05 / 07</div>
+    </div>
+    <div class="info-zone">
+      <div class="info-top">
+        <div>
+          <div class="trek-name">Miyar<br><span class="accent">Valley</span></div>
+          <div class="trek-region">Lahaul, Himachal Pradesh</div>
+        </div>
+        <div class="trek-stats">
+          <div class="stat">
+            <div class="stat-value">~80 km</div>
+            <div class="stat-label">Distance</div>
+          </div>
+          <div class="stat" style="margin-top:6px">
+            <div class="stat-value">5,050 m</div>
+            <div class="stat-label">Max Elevation</div>
+          </div>
+        </div>
+      </div>
+      <div class="info-divider"></div>
+      <div class="info-bottom">
+        <div class="trek-hook">Walking beside glaciers and through flower-filled meadows towards a ring of unclimbed peaks. Lahaul's most <strong>gorgeous secret.</strong></div>
+        <div class="brand-footer">
+          <div class="logo-text">Out on Odyssey</div>
+          <div class="handle">@outonodyssey</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 5 — GHEPAN LAKE
+════════════════════════════════════════════ -->
+<div class="slide-label">Slide 06 — Ghepan Lake</div>
+<div class="slide-wrap">
+  <div class="trek-card">
+    <div class="image-zone" style="height:360px">
+      <div class="image-placeholder">
+        <span class="ph-icon">🏔</span>
+        <span class="ph-label">Add Ghepan Lake photo here</span>
+      </div>
+      <div class="diff-badge">Moderate</div>
+      <div class="slide-counter">06 / 07</div>
+    </div>
+    <div class="info-zone">
+      <div class="info-top">
+        <div>
+          <div class="trek-name">Ghepan<br><span class="accent">Lake</span></div>
+          <div class="trek-region">Lahaul, Himachal Pradesh</div>
+        </div>
+        <div class="trek-stats">
+          <div class="stat">
+            <div class="stat-value">~40 km</div>
+            <div class="stat-label">Distance</div>
+          </div>
+          <div class="stat" style="margin-top:6px">
+            <div class="stat-value">4,270 m</div>
+            <div class="stat-label">Max Elevation</div>
+          </div>
+        </div>
+      </div>
+      <div class="info-divider"></div>
+      <div class="info-bottom">
+        <div class="trek-hook">A sacred turquoise lake cupped between ridgelines in Lahaul — <strong>stunning, quiet, and barely on the map.</strong> Keep it that way.</div>
+        <div class="brand-footer">
+          <div class="logo-text">Out on Odyssey</div>
+          <div class="handle">@outonodyssey</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 6 — KANG LA (HIGHLIGHT)
+════════════════════════════════════════════ -->
+<div class="slide-label">Slide 07 — Kang La · This Year's Highlight</div>
+<div class="slide-wrap slide-highlight">
+  <div class="trek-card">
+    <div class="image-zone" style="height:360px">
+      <div class="image-placeholder">
+        <span class="ph-icon">🏔</span>
+        <span class="ph-label">Add Kang La photo here</span>
+      </div>
+      <div class="diff-badge highlight">★ Highlight 2026</div>
+      <div class="slide-counter" style="color:var(--orange)">07 / 07</div>
+    </div>
+    <div class="info-zone" style="position:relative">
+      <div class="highlight-ribbon">The one you do not want to miss this year</div>
+      <div class="info-top" style="margin-top:20px">
+        <div>
+          <div class="trek-name" style="font-size:58px">Kang<br><span class="accent">La</span></div>
+          <div class="trek-region">Spiti, Himachal Pradesh</div>
+        </div>
+        <div class="trek-stats">
+          <div class="stat">
+            <div class="stat-value">~90 km</div>
+            <div class="stat-label">Distance</div>
+          </div>
+          <div class="stat" style="margin-top:6px">
+            <div class="stat-value">5,468 m</div>
+            <div class="stat-label">Max Elevation</div>
+          </div>
+        </div>
+      </div>
+      <div class="info-divider"></div>
+      <div class="info-bottom">
+        <div class="trek-hook">Remote, relentless, and quietly spectacular. Kang La is the kind of pass that asks everything of you — and gives back <strong>more than you imagined.</strong></div>
+        <div class="brand-footer">
+          <div class="logo-text">Out on Odyssey</div>
+          <div class="handle">@outonodyssey</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 8 — CTA / CLOSING CARD
+════════════════════════════════════════════ -->
+<div class="slide-label">Slide 08 — CTA / Closing</div>
+<div class="slide-wrap">
+  <div class="slide-cta">
+    <div class="brand-mark">Out on Odyssey</div>
+    <div class="cta-hero">
+      <div class="cta-eyebrow">Your season starts now</div>
+      <div class="cta-head">Pick<br>Your<br><span>Pass.</span></div>
+      <div class="cta-rule"></div>
+      <div class="cta-sub">Six treks. One short window. Zero guarantees it'll be this good next year.</div>
+    </div>
+    <div class="cta-bottom">
+      <div class="cta-pill">Link in Bio →</div>
+      <div class="cta-handle">@outonodyssey</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
